@@ -1,0 +1,39 @@
+<resources>
+    <!-- 应用名称 -->
+    <string name="app_name">个人记账本</string>
+
+    <!-- 登录页面 -->
+    <string name="hint_username">请输入用户名</string>
+    <string name="hint_password">请输入密码</string>
+    <string name="btn_login">登录</string>
+    <string name="login_hint">测试账号: admin / 123456</string>
+
+    <!-- 主页面 -->
+    <string name="total_income">总收入</string>
+    <string name="total_expense">总支出</string>
+    <string name="no_records">暂无记录</string>
+
+    <!-- 添加记录页面 -->
+    <string name="label_type">类型</string>
+    <string name="type_expense">支出</string>
+    <string name="type_income">收入</string>
+    <string name="label_category">分类</string>
+    <string name="label_amount">金额</string>
+    <string name="hint_amount">请输入金额</string>
+    <string name="label_date">日期时间</string>
+    <string name="select_date">选择日期</string>
+    <string name="select_time">选择时间</string>
+    <string name="label_remark">备注</string>
+    <string name="hint_remark">请输入备注信息</string>
+    <string name="btn_save">保存</string>
+
+    <!-- 详情页面 -->
+    <string name="record_detail">账单详情</string>
+    <string name="label_time">时间</string>
+    <string name="btn_edit">编辑</string>
+    <string name="btn_delete">删除</string>
+
+    <!-- 通用 -->
+    <string name="confirm">确定</string>
+    <string name="cancel">取消</string>
+</resources>
